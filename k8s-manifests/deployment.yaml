@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: seu-usuario/tech-challenge-app:latest
+        image: vitorvieira12/tech-challenge-app:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
