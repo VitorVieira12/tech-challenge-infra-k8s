@@ -1,0 +1,24 @@
+# AWS Configuration
+aws_region  = "us-east-1"
+environment = "production"
+
+# EKS Cluster Configuration
+cluster_name    = "tech-challenge-cluster"
+cluster_version = "1.28"
+
+# VPC Configuration
+vpc_cidr = "10.0.0.0/16"
+
+# Node Group Configuration
+node_instance_types = ["t3.medium"]
+node_desired_size   = 2
+node_min_size       = 2
+node_max_size       = 5
+
+# Lambda Function ARN (from tech-challenge-lambda)
+# Get this from: cd ../tech-challenge-lambda && terraform output lambda_function_arn
+lambda_function_arn = "arn:aws:lambda:us-east-1:ACCOUNT_ID:function:tech-challenge-auth-cpf"
+
+# RDS Endpoint (from tech-challenge-infra-db)
+# Get this from: cd ../tech-challenge-infra-db/terraform && terraform output rds_endpoint
+rds_endpoint = "tech-challenge-db.xxxxxxxxxxxxx.us-east-1.rds.amazonaws.com:5432"
