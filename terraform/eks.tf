@@ -34,7 +34,7 @@ module "eks" {
   # EKS Managed Node Groups
   eks_managed_node_groups = {
     main = {
-      name = "${var.cluster_name}-node-group"
+      name = "tc-nodes"
 
       instance_types = var.node_instance_types
       capacity_type  = "ON_DEMAND"
