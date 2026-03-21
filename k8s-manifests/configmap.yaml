@@ -5,7 +5,7 @@ metadata:
   namespace: tech-challenge
 data:
   SPRING_PROFILES_ACTIVE: "production"
-  SPRING_JPA_HIBERNATE_DDL_AUTO: "validate"
+  SPRING_JPA_HIBERNATE_DDL_AUTO: "update"
   SPRING_JPA_SHOW_SQL: "false"
   NEW_RELIC_APP_NAME: "Tech Challenge - Oficina"
   NEW_RELIC_LOG_FILE_NAME: "STDOUT"

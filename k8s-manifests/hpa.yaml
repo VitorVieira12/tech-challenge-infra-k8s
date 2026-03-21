@@ -11,8 +11,8 @@ spec:
     kind: Deployment
     name: tech-challenge-app
   
-  minReplicas: 2
-  maxReplicas: 10
+  minReplicas: 1
+  maxReplicas: 3
   
   metrics:
   # CPU-based scaling
