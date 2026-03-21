@@ -134,8 +134,8 @@ spec:
             port: 8080
           initialDelaySeconds: 0
           periodSeconds: 10
-          timeoutSeconds: 3
-          failureThreshold: 30
+          timeoutSeconds: 5
+          failureThreshold: 90
       
       # Optional: Pod disruption budget for high availability
       affinity:
