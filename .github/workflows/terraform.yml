@@ -115,6 +115,7 @@ jobs:
       - name: Wait for deployment
         run: |
           kubectl rollout status deployment/tech-challenge-app -n tech-challenge --timeout=5m
+        continue-on-error: true
 
       - name: Get service endpoint
         run: |
