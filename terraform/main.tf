@@ -15,7 +15,7 @@ terraform {
   backend "s3" {
     bucket = "tech-challenge-terraform-state"
     key    = "k8s/terraform.tfstate"
-    region = "us-east-1"
+    region = "eu-west-1"
   }
 }
 
