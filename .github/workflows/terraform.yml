@@ -95,7 +95,19 @@ jobs:
         run: |
           kubectl apply -f k8s-manifests/namespace.yaml
           kubectl apply -f k8s-manifests/configmap.yaml
-          kubectl apply -f k8s-manifests/secret.yaml
+          
+          kubectl create secret generic app-secrets \
+            --namespace tech-challenge \
+            --from-literal=db_username=${{ secrets.DB_USERNAME }} \
+            --from-literal=db_password=${{ secrets.DB_PASSWORD }} \
+            --from-literal=jwt_secret=${{ secrets.JWT_SECRET }} \
+            --dry-run=client -o yaml | kubectl apply -f -
+          
+          kubectl create secret generic newrelic-secret \
+            --namespace tech-challenge \
+            --from-literal=license_key=${{ secrets.NEW_RELIC_LICENSE_KEY }} \
+            --dry-run=client -o yaml | kubectl apply -f -
+          
           kubectl apply -f k8s-manifests/deployment.yaml
           kubectl apply -f k8s-manifests/service.yaml
           kubectl apply -f k8s-manifests/hpa.yaml

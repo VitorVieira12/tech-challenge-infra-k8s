@@ -47,10 +47,10 @@ spec:
         
         # Database Configuration
         - name: SPRING_DATASOURCE_URL
-          value: "jdbc:postgresql://$(DB_HOST):5432/tech_challenge"
+          value: "jdbc:postgresql://tech-challenge-db.cyxi4ysc4y33.us-east-1.rds.amazonaws.com:5432/tech_challenge"
         
         - name: DB_HOST
-          value: "CHANGE_ME_RDS_ENDPOINT_FROM_TERRAFORM"
+          value: "tech-challenge-db.cyxi4ysc4y33.us-east-1.rds.amazonaws.com"
         
         - name: SPRING_DATASOURCE_USERNAME
           valueFrom:
