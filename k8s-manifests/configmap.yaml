@@ -10,5 +10,5 @@ data:
   NEW_RELIC_APP_NAME: "Tech Challenge - Oficina"
   NEW_RELIC_LOG_FILE_NAME: "STDOUT"
   NEW_RELIC_DISTRIBUTED_TRACING_ENABLED: "true"
-  # Database host will be injected from Terraform outputs
-  # DB_HOST: "tech-challenge-db.xxxxx.us-east-1.rds.amazonaws.com"
+  MANAGEMENT_HEALTH_MAIL_ENABLED: "false"
+  APP_EMAIL_ENABLED: "false"

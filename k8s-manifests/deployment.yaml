@@ -75,6 +75,19 @@ spec:
         - name: JWT_EXPIRATION
           value: "86400000"
         
+        # Disable Mail Health Check (no real SMTP configured)
+        - name: MANAGEMENT_HEALTH_MAIL_ENABLED
+          valueFrom:
+            configMapKeyRef:
+              name: app-config
+              key: MANAGEMENT_HEALTH_MAIL_ENABLED
+        
+        - name: APP_EMAIL_ENABLED
+          valueFrom:
+            configMapKeyRef:
+              name: app-config
+              key: APP_EMAIL_ENABLED
+        
         # New Relic Configuration
         - name: NEW_RELIC_LICENSE_KEY
           valueFrom:
